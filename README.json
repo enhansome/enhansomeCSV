@@ -19,7 +19,7 @@
             "open_issues": 0,
             "owner": "learnbyexample",
             "repo": "Command-line-text-processing",
-            "stars": 10176,
+            "stars": 10177,
             "topics": [
               "awk",
               "command-line",
@@ -47,11 +47,11 @@
             "id": 320463703,
             "language": "Rust",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T14:39:21Z",
-            "open_issues": 21,
+            "last_commit": "2026-11-30T06:12:47Z",
+            "open_issues": 23,
             "owner": "dathere",
             "repo": "qsv",
-            "stars": 3889,
+            "stars": 3895,
             "topics": [
               "ai",
               "ckan",
@@ -114,7 +114,7 @@
             "open_issues": 26,
             "owner": "mcastorina",
             "repo": "graph-cli",
-            "stars": 808,
+            "stars": 809,
             "topics": []
           },
           "first_seen": "2026-08-28T13:45:43.376Z"
@@ -131,7 +131,7 @@
             "id": 53295528,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-10-11T03:32:59Z",
+            "last_commit": "2026-11-30T01:29:24Z",
             "open_issues": 23,
             "owner": "mechatroner",
             "repo": "rainbow_csv",
@@ -396,11 +396,11 @@
             "id": 26898879,
             "language": null,
             "license": "MIT",
-            "last_commit": "2026-11-28T17:38:19Z",
+            "last_commit": "2026-11-29T17:57:30Z",
             "open_issues": 172,
             "owner": "awesomedata",
             "repo": "awesome-public-datasets",
-            "stars": 80550,
+            "stars": 80573,
             "topics": [
               "aaron-swartz",
               "awesome-public-datasets",
@@ -486,7 +486,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T09:50:16.547Z",
+    "last_updated": "2026-11-30T11:01:26.070Z",
     "original_repository_info": {
       "archived": false,
       "description": "🕶️A curated list of awesome tools for dealing with CSV.",
@@ -495,7 +495,7 @@
       "language": "PowerShell",
       "license": "CC0-1.0",
       "last_commit": "2026-06-11T02:43:51Z",
-      "open_issues": 25,
+      "open_issues": 26,
       "owner": "secretGeek",
       "repo": "AwesomeCSV",
       "stars": 961,
