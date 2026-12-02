@@ -29,11 +29,11 @@ Here are some awesome tools for dealing with CSV:
 ## Tools
 
 * [awk by example](https://github.com/learnbyexample/Command-line-text-processing/blob/master/gnu_awk.md#default-field-separation) ⚠️ Archived - Comprehensive examples of using awk.
-* [QSV](https://github.com/dathere/qsv) ⭐ 3,906 | 🐛 21 | 🌐 Rust | 📅 2026-12-01 - A fast CSV command-line toolkit written in Rust, (an update to xsv).
+* [QSV](https://github.com/dathere/qsv) ⭐ 3,918 | 🐛 21 | 🌐 Rust | 📅 2026-12-02 - A fast CSV command-line toolkit written in Rust, (an update to xsv).
 * [ParaText](https://github.com/wiseio/paratext) ⭐ 1,050 | 🐛 34 | 🌐 C++ | 📅 2023-09-05 - CSV parsing at 2.5 GB per second.
 * [graph-cli](https://github.com/mcastorina/graph-cli) ⭐ 809 | 🐛 26 | 🌐 Python | 📅 2022-09-03 - Flexible command line tool to create graphs from CSV data.
 * [Rainbow CSV plugins](https://github.com/mechatroner/rainbow_csv#rainbow-csv-in-other-editors) ⭐ 726 | 🐛 23 | 🌐 Python | 📅 2026-11-30 - Collection of text editor plugins for CSV/TSV syntax highlighting. Available for [Vim](https://github.com/mechatroner/rainbow_csv) ⭐ 726 | 🐛 23 | 🌐 Python | 📅 2026-11-30, [VS Code](https://marketplace.visualstudio.com/items?itemName=mechatroner.rainbow-csv), [Atom](https://atom.io/packages/rainbow-csv), [Sublime Text](https://packagecontrol.io/packages/rainbow_csv) and other editors.
-* [Data Wrangler](https://github.com/microsoft/vscode-data-wrangler) ⭐ 616 | 🐛 278 | 📅 2025-12-03 - Data Wrangler is a code-centric data cleaning tool that is integrated into VS Code and VS Code Jupyter Notebooks.
+* [Data Wrangler](https://github.com/microsoft/vscode-data-wrangler) ⭐ 616 | 🐛 279 | 📅 2025-12-03 - Data Wrangler is a code-centric data cleaning tool that is integrated into VS Code and VS Code Jupyter Notebooks.
 * [d3-dsv](https://github.com/d3/d3-dsv) ⭐ 448 | 🐛 17 | 🌐 JavaScript | 📅 2026-11-03 - d3.js parser and formatter module for delimiter-separated values.
 * [C#: kbCSV](https://github.com/kentcb/KBCsv/blob/master/README.md) ⭐ 78 | 🐛 6 | 🌐 C# | 📅 2021-03-26 - An efficient, easy to use .NET parsing and writing library for CSV.
 * [CSVGet](http://github.com/fizx/csvget/tree/master) ⭐ 47 | 🐛 0 | 🌐 Ruby | 📅 2009-10-16 - Get structured data from sites as CSV.
@@ -80,7 +80,7 @@ Here are some awesome tools for dealing with CSV:
 
 ### Convert to or from CSV
 
-* [CSV to Table](https://github.com/vividvilla/csvtotable) ⭐ 1,189 | 🐛 7 | 🌐 Go | 📅 2026-11-10 - Convert CSV files to searchable and sortable HTML table.
+* [CSV to Table](https://github.com/vividvilla/csvtotable) ⭐ 1,191 | 🐛 7 | 🌐 Go | 📅 2026-11-10 - Convert CSV files to searchable and sortable HTML table.
 
 ### CSV <-> JSON
 
@@ -109,7 +109,7 @@ Here are some awesome tools for dealing with CSV:
 
 ## Data
 
-* [awesome-public-datasets](https://github.com/awesomedata/awesome-public-datasets) ⭐ 80,594 | 🐛 172 | 📅 2026-11-30 - A topic-centric list of high-quality open datasets in public domains.
+* [awesome-public-datasets](https://github.com/awesomedata/awesome-public-datasets) ⭐ 80,619 | 🐛 173 | 📅 2026-12-02 - A topic-centric list of high-quality open datasets in public domains.
 * [US Data.gov](https://catalog.data.gov/dataset?res_format=CSV) - 18789+ CSV datasets.
 * [Australian Government Open Data](https://data.gov.au/dataset?res_format=CSV) - 2715+ CSV datasets.
 * [Reference data in csv](https://datahub.io/collections/reference-data) - Easy-to-use reference data in CSV and JSON formats.
@@ -134,7 +134,7 @@ Here are some awesome tools for dealing with CSV:
 
 ## META: Other similar lists
 
-* [structured-text-tools](https://github.com/dbohdan/structured-text-tools) ⭐ 7,149 | 🐛 11 | 📅 2026-10-16 - List of command line tools for manipulating CSV / XML / HTML / JSON / INI etc.
+* [structured-text-tools](https://github.com/dbohdan/structured-text-tools) ⭐ 7,150 | 🐛 11 | 📅 2026-10-16 - List of command line tools for manipulating CSV / XML / HTML / JSON / INI etc.
 * [META-META](https://raw.githubusercontent.com/secretGeek/AwesomeCSV/master/awesomecsv.csv) - **This list as CSV**.
 * [META-META-META](https://nimbletext.com/Live/-971009575/) - A NimbleText pattern that produces this markdown page from this list as a CSV.
 
@@ -162,4 +162,4 @@ To the extent possible under law, [Leon Bambrick](http://secretgeek.net) has wai
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
